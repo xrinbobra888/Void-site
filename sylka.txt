@@ -1,0 +1,10 @@
+// Format: url name logo.png
+// url - project link
+// name - button text (use _ instead of spaces). You can also use: url | name | logo.png
+// logo.png - image file name from logoz/ folder
+// Example: https://github.com/user/repo MyProject logo.png
+// Lines starting with // are ignored.
+
+https://github.com/xrinbobra888/Void_Text_Editor Void_Code void_code.webp
+https://github.com/xrinbobra888/Void-Browser Void_Browser void_browser.png
+https://github.com/xrinbobra888/Rust-Minecraft-Launcher Void_Launcher void_launcher.png
